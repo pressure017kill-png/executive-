@@ -1,49 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101312">
-<meta name="description" content="Explore commercial kitchen systems, refrigeration, fast-food equipment, food processing machinery and stainless-steel workspaces.">
-<title>Gallery | CHANKKLIN</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<style>
-.gallery-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;grid-auto-rows:300px;gap:18px}
-.gallery-card{display:block;position:relative;overflow:hidden;background:#202723;min-height:260px;color:#fff}
-.gallery-card.gallery-large{grid-row:span 2}
-.gallery-card img{width:100%;height:100%;object-fit:cover;transition:transform .8s;filter:saturate(.78)}
-.gallery-card:hover img{transform:scale(1.07)}
-.gallery-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,9,7,.88),rgba(5,9,7,.02) 70%)}
-.gallery-card figcaption{position:absolute;z-index:1;left:24px;right:22px;bottom:23px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.gallery-card figcaption small{display:block;margin-top:8px;color:#d3bd8f;font-size:9px;letter-spacing:.16em}
-.gallery-card .arrow{position:absolute;z-index:2;right:22px;bottom:22px;color:#d3b77e;font-size:22px}
-.gallery-intro{max-width:620px;color:#737b73;margin:-15px 0 42px}
-.gallery-note{font-size:10px;color:#858b84;margin-top:35px;border-top:1px solid #d8d8d0;padding-top:15px}
-@media(max-width:700px){
- .gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:230px;gap:12px}
- .gallery-card.gallery-large{grid-row:span 1;grid-column:span 2;min-height:290px}
- .gallery-card figcaption{left:15px;right:15px;bottom:16px;font-size:10px}
- .gallery-card .arrow{right:14px;bottom:14px}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101312">
+  <meta name="description" content="Explore commercial kitchen, refrigeration, food preparation and stainless-steel equipment categories from CHANKKLIN.">
+  <title>Equipment Gallery | CHANKKLIN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Gallery-only refinements: leaves the shared styles.css untouched. */
+    .gallery-intro { background:#111714; color:#f2f0e9; padding:34px 0 0; }
+    .gallery-intro .wrap { display:flex; justify-content:flex-end; }
+    .gallery-intro .text-link { color:#f2f0e9; margin:0 0 28px; }
+    .gallery-section { background:#111714; padding:24px 0 86px; }
+    .gallery-cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; }
+    .gallery-card { position:relative; display:block; min-width:0; height:clamp(300px,42vw,510px); overflow:hidden; background:#202723; color:#fff; isolation:isolate; }
+    .gallery-card:first-child { grid-row:span 2; height:auto; min-height:622px; }
+    .gallery-card img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .75s ease; filter:saturate(.78); }
+    .gallery-card:hover img, .gallery-card:focus-visible img { transform:scale(1.045); }
+    .gallery-card:after { content:""; position:absolute; inset:0; z-index:1; background:linear-gradient(0deg,rgba(5,9,7,.92) 0%,rgba(5,9,7,.28) 48%,rgba(5,9,7,.02) 100%); }
+    .gallery-card-copy { position:absolute; z-index:2; left:clamp(20px,3vw,38px); right:22px; bottom:clamp(22px,3vw,38px); }
+    .gallery-card-kicker { display:block; color:#d3b77e; font-size:10px; letter-spacing:.22em; text-transform:uppercase; margin-bottom:13px; }
+    .gallery-card h2 { max-width:440px; font-size:clamp(25px,3.1vw,42px); line-height:1.08; letter-spacing:-.045em; margin:0; font-weight:700; }
+    .gallery-card-arrow { position:absolute; right:0; bottom:2px; color:#d3b77e; font-size:24px; }
+    .gallery-note { color:#aeb6ad; font-size:11px; line-height:1.7; margin:24px 0 0; }
+    @media(max-width:700px) {
+      .gallery-section { padding:18px 0 58px; }
+      .gallery-cards { grid-template-columns:1fr 1fr; gap:12px; align-items:stretch; }
+      .gallery-card, .gallery-card:first-child { grid-row:auto; height:clamp(245px,76vw,340px); min-height:0; }
+      .gallery-card-copy { left:13px; right:13px; bottom:15px; }
+      .gallery-card-kicker { font-size:8px; letter-spacing:.15em; margin-bottom:8px; }
+      .gallery-card h2 { font-size:clamp(17px,4.5vw,23px); line-height:1.12; }
+      .gallery-card-arrow { right:0; bottom:0; font-size:18px; }
+      .gallery-intro .text-link { font-size:9px; margin-bottom:18px; }
+      .gallery-note { font-size:10px; margin-top:18px; }
+    }
+    @media(max-width:360px) {
+      .gallery-cards { grid-template-columns:1fr; }
+      .gallery-card, .gallery-card:first-child { height:310px; }
+      .gallery-card h2 { font-size:24px; }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      .gallery-card img { transition:none; }
+    }
+  </style>
 </head>
 <body>
-<div class="topline"><div class="wrap topline-inner"><span>ABUJA, NIGERIA</span><span>COMMERCIAL & INDUSTRIAL EQUIPMENT</span><a href="tel:+2348147358028">0814 735 8028</a></div></div>
-<header class="site-header"><div class="wrap nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">C<span>.</span></span><span class="brand-name">CHANKKLIN<small>ULTRAMODERN INDUSTRIAL KITCHEN WARES LTD</small></span></a><button class="menu-toggle" aria-label="Toggle menu">☰</button><nav class="main-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="services.html">Services</a><a href="industries.html">Industries</a><a href="gallery.html" class="active">Gallery</a><a href="contact.html">Contact</a><a class="nav-cta" href="contact.html">Get in touch <span>↗</span></a></nav></div></header>
-<main>
-<section class="page-hero"><div class="wrap"><div class="section-kicker gold">EQUIPMENT IN FOCUS / 06</div><h1>Built in stainless.<br><em>Designed for work.</em></h1><p>A closer look at equipment categories for professional kitchens and food-service operations.</p></div></section>
-<section class="wrap section-pad">
-<p class="gallery-intro">Choose a category to explore a larger collection of equipment examples. Select any image to open its dedicated gallery.</p>
-<div class="gallery-grid">
-<a class="gallery-card gallery-large" href="kitchen-systems.html"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1400&q=85" alt="Modern commercial kitchen interior"><figcaption>Commercial kitchen systems<small>Explore the collection</small></figcaption><span class="arrow">↗</span></a>
-<a class="gallery-card" href="refrigeration.html"><img src="https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?auto=format&fit=crop&w=1000&q=85" alt="Refrigeration and cold storage equipment"><figcaption>Commercial refrigeration<small>Explore the collection</small></figcaption><span class="arrow">↗</span></a>
-<a class="gallery-card" href="fast-food-equipment.html"><img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1000&q=85" alt="Professional food service equipment"><figcaption>Fast-food equipment<small>Explore the collection</small></figcaption><span class="arrow">↗</span></a>
-<a class="gallery-card" href="food-processing.html"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=85" alt="Industrial processing equipment"><figcaption>Food processing machinery<small>Explore the collection</small></figcaption><span class="arrow">↗</span></a>
-<a class="gallery-card" href="stainless-workspaces.html"><img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=1000&q=85" alt="Stainless steel commercial kitchen workspace"><figcaption>Stainless-steel workspaces<small>Explore the collection</small></figcaption><span class="arrow">↗</span></a>
-</div>
-<p class="gallery-note">Photographs are illustrative equipment references, not confirmation of current CHANKKLIN stock, premises or completed installations. Confirm product availability and replace reference images with company-approved photographs before official publication.</p>
-</section>
-</main>
-<footer class="footer"><div class="wrap footer-main"><div class="brand footer-brand"><span class="brand-mark">C<span>.</span></span><span class="brand-name">CHANKKLIN<small>ULTRAMODERN INDUSTRIAL KITCHEN WARES LTD</small></span></div><p>Professional equipment for commercial kitchens, bakeries, supermarkets and more.</p><div class="footer-links"><a href="products.html">Equipment</a><a href="services.html">Services</a><a href="contact.html">Contact</a></div></div><div class="wrap footer-bottom"><span>© <span id="year"></span> CHANKKLIN ULTRAMODERN INDUSTRIAL KITCHEN WARES LTD</span><span>UTAKO, ABUJA · NIGERIA</span></div></footer>
-<script src="script.js"></script></body></html>
+  <div class="topline"><div class="wrap topline-inner"><span>ABUJA, NIGERIA</span><span>COMMERCIAL &amp; INDUSTRIAL EQUIPMENT</span><a href="tel:+2348147358028">0814 735 8028</a></div></div>
+  <header class="site-header">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">C<span>.</span></span><span class="brand-name">CHANKKLIN<small>ULTRAMODERN INDUSTRIAL KITCHEN WARES LTD</small></span></a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="main-nav">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="services.html">Services</a><a href="industries.html">Industries</a><a href="gallery.html" class="active">Gallery</a><a href="contact.html">Contact</a><a class="nav-cta" href="contact.html">Get in touch <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="section-kicker gold">EQUIPMENT IN FOCUS / 06</div>
+        <h1>Built in stainless.<br><em>Designed for work.</em></h1>
+        <p>Explore equipment categories for commercial kitchens, food businesses and professional operations.</p>
+      </div>
+    </section>
+
+    <section class="gallery-intro">
+      <div class="wrap"><a class="text-link light" href="#categories">View all categories <span>→</span></a></div>
+    </section>
+
+    <section class="gallery-section" id="categories">
+      <div class="wrap">
+        <div class="gallery-cards">
+          <a class="gallery-card" href="refrigeration.html">
+            <img src="https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Commercial refrigeration display and cold storage equipment" loading="eager">
+            <div class="gallery-card-copy"><span class="gallery-card-kicker">01 / Cold chain</span><h2>Commercial Refrigeration</h2><span class="gallery-card-arrow">↗</span></div>
+          </a>
+          <a class="gallery-card" href="kitchen-systems.html">
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Professional commercial kitchen system" loading="lazy">
+            <div class="gallery-card-copy"><span class="gallery-card-kicker">02 / Kitchen infrastructure</span><h2>Commercial Kitchen Systems</h2><span class="gallery-card-arrow">↗</span></div>
+          </a>
+          <a class="gallery-card" href="fast-food-equipment.html">
+            <img src="https://images.unsplash.com/photo-1555992336-03a23c7b20ee?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Professional food preparation and cooking equipment" loading="lazy">
+            <div class="gallery-card-copy"><span class="gallery-card-kicker">03 / Cooking systems</span><h2>Cooking &amp; Fast Food</h2><span class="gallery-card-arrow">↗</span></div>
+          </a>
+          <a class="gallery-card" href="food-processing.html">
+            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Food production and processing machinery" loading="lazy">
+            <div class="gallery-card-copy"><span class="gallery-card-kicker">04 / Food preparation</span><h2>Processing &amp; Preparation</h2><span class="gallery-card-arrow">↗</span></div>
+          </a>
+          <a class="gallery-card" href="stainless-workspaces.html">
+            <img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Stainless steel professional kitchen workspace" loading="lazy">
+            <div class="gallery-card-copy"><span class="gallery-card-kicker">05 / Stainless fabrication</span><h2>Stainless Workspaces</h2><span class="gallery-card-arrow">↗</span></div>
+          </a>
+        </div>
+        <p class="gallery-note">Images are illustrative references, not confirmation of current stock or completed CHANKKLIN installations. Please contact CHANKKLIN to confirm equipment specifications and availability.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-main">
+      <div class="brand footer-brand"><span class="brand-mark">C<span>.</span></span><span class="brand-name">CHANKKLIN<small>ULTRAMODERN INDUSTRIAL KITCHEN WARES LTD</small></span></div>
+      <p>Professional equipment for commercial kitchens, bakeries, supermarkets and more.</p>
+      <div class="footer-links"><a href="products.html">Equipment</a><a href="services.html">Services</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div class="wrap footer-bottom"><span>© <span id="year"></span> CHANKKLIN ULTRAMODERN INDUSTRIAL KITCHEN WARES LTD</span><span>UTAKO, ABUJA · NIGERIA</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

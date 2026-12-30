@@ -1,24 +1,27 @@
-CHANKKLIN GALLERY UPDATE
-========================
+CHANKKLIN GALLERY MOBILE FIX
 
-This is a small update package for the existing executive- repository.
+Upload and commit the included gallery.html to the root of the existing GitHub repository, replacing the current gallery.html.
 
-FILES INCLUDED
-- gallery.html (replace the existing file)
-- kitchen-systems.html (new)
-- refrigeration.html (new)
-- fast-food-equipment.html (new)
-- food-processing.html (new)
-- stainless-workspaces.html (new)
+This is a targeted gallery-only fix:
+- styles.css is NOT included and should remain unchanged.
+- script.js is NOT included and should remain unchanged.
+- The page uses the existing category pages:
+  refrigeration.html
+  kitchen-systems.html
+  fast-food-equipment.html
+  food-processing.html
+  stainless-workspaces.html
 
-IMPORTANT
-- Keep your existing index.html, styles.css, script.js and all other pages unchanged.
-- The new pages reuse your existing styles.css and script.js.
-- Images are illustrative references hosted externally. They are not verified CHANKKLIN inventory or completed-project photos. Replace with company-approved images before official publication.
+What changed:
+- Fixed the mobile gallery grid so cards display as balanced two-column tiles.
+- Removed the oversized/tall first card on mobile.
+- Replaced the broken refrigeration image URL with a different illustrative image source.
+- Added scoped styles inside gallery.html so the shared styles.css is not modified.
 
-UPLOAD
-1. Open the GitHub repository.
-2. Upload all files in this folder.
-3. Replace the existing gallery.html when prompted.
-4. Add the five new HTML pages.
-5. Commit changes. Vercel should redeploy automatically.
+After committing:
+1. Wait for Vercel's deployment to show Ready.
+2. Open the live Gallery page and refresh it.
+3. Test each category card.
+4. Confirm images load on the phone.
+
+Images are illustrative only, not verified company inventory or installations. Replace them with company-approved images before official publication.
