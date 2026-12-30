@@ -1,27 +1,26 @@
-CHANKKLIN GALLERY MOBILE FIX
+CHANKKLIN EQUIPMENT-ONLY GALLERY UPDATE
 
-Upload and commit the included gallery.html to the root of the existing GitHub repository, replacing the current gallery.html.
+Upload all files in this ZIP to the ROOT of the existing GitHub repository, replacing the six matching HTML files and adding the 20 WEBP image files.
 
-This is a targeted gallery-only fix:
-- styles.css is NOT included and should remain unchanged.
-- script.js is NOT included and should remain unchanged.
-- The page uses the existing category pages:
-  refrigeration.html
-  kitchen-systems.html
-  fast-food-equipment.html
-  food-processing.html
-  stainless-workspaces.html
+Files included:
+- gallery.html (main gallery with 20 equipment-only photos)
+- refrigeration.html
+- kitchen-systems.html
+- fast-food-equipment.html
+- food-processing.html
+- stainless-workspaces.html
+- 20 separate .webp equipment images
 
-What changed:
-- Fixed the mobile gallery grid so cards display as balanced two-column tiles.
-- Removed the oversized/tall first card on mobile.
-- Replaced the broken refrigeration image URL with a different illustrative image source.
-- Added scoped styles inside gallery.html so the shared styles.css is not modified.
+IMPORTANT:
+- Keep the existing styles.css and script.js. They are not included or replaced.
+- Upload every file in this ZIP to the repository root. Do not put the images inside a subfolder; the HTML pages refer to image files in the same root folder.
+- The gallery and category pages show equipment only: no people, meals, lifestyle kitchens or residential interiors.
+- These are original generated illustrative equipment images, not verified CHANKKLIN inventory, brands, specifications or completed installations. Replace them with company-approved real product photos when available.
 
-After committing:
-1. Wait for Vercel's deployment to show Ready.
-2. Open the live Gallery page and refresh it.
-3. Test each category card.
-4. Confirm images load on the phone.
-
-Images are illustrative only, not verified company inventory or installations. Replace them with company-approved images before official publication.
+UPLOAD:
+1. Extract this ZIP on your phone.
+2. In GitHub, open the repository and choose Add file > Upload files.
+3. Select all 27 files from the extracted folder (six HTML files, 20 WEBP images and this README), and upload them to the repository root.
+4. Commit changes.
+5. Wait for Vercel deployment to show Ready.
+6. Open /gallery.html?v=3 and test the gallery and category pages.
