@@ -1,6 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101312"><meta name="description" content="CHANKKLIN ULTRAMODERN INDUSTRIAL KITCHEN WARES LTD — commercial kitchen, bakery, refrigeration and supermarket equipment in Abuja, Nigeria."><title>Home | CHANKKLIN</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101312"><meta name="description" content="CHANKKLIN ULTRAMODERN INDUSTRIAL KITCHEN WARES LTD — commercial kitchen, bakery, refrigeration and supermarket equipment in Abuja, Nigeria."><title>Home | CHANKKLIN</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+<style>
+/* Homepage equipment-card spacing and responsive layout refinement */
+.equipment-grid {
+  gap: 22px;
+  align-items: stretch;
+}
+.equipment-card {
+  min-width: 0;
+  min-height: 260px;
+}
+@media (min-width: 701px) {
+  .equipment-grid {
+    grid-template-columns: 1.12fr 1fr 1fr;
+    grid-template-rows: repeat(2, minmax(260px, 1fr));
+    gap: 22px;
+  }
+}
+@media (max-width: 700px) {
+  .equipment-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    grid-auto-rows: 270px;
+    gap: 18px;
+  }
+  .equipment-card,
+  .equipment-card.tall {
+    grid-row: auto;
+    grid-column: auto;
+    min-height: 270px;
+  }
+  .card-overlay {
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+  }
+  .card-overlay h3 {
+    font-size: clamp(22px, 6vw, 28px);
+  }
+}
+</style></head>
 <body>
 <div class="topline"><div class="wrap topline-inner"><span>ABUJA, NIGERIA</span><span>COMMERCIAL & INDUSTRIAL EQUIPMENT</span><a href="tel:+2348147358028">0814 735 8028</a></div></div>
 <header class="site-header"><div class="wrap nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">C<span>.</span></span><span class="brand-name">CHANKKLIN<small>ULTRAMODERN INDUSTRIAL KITCHEN WARES LTD</small></span></a><button class="menu-toggle" aria-label="Toggle menu">☰</button><nav class="main-nav"><a href="index.html" class="active">Home</a><a href="about.html" class="">About</a><a href="products.html" class="">Products</a><a href="services.html" class="">Services</a><a href="industries.html" class="">Industries</a><a href="gallery.html" class="">Gallery</a><a href="contact.html" class="">Contact</a><a class="nav-cta" href="contact.html">Get in touch <span>↗</span></a></nav></div></header>
@@ -25,7 +65,7 @@
 <section class="dark-band section-pad"><div class="wrap">
   <div class="section-head"><div><div class="section-kicker gold">02 / EQUIPMENT PORTFOLIO</div><h2>Purpose-built for<br><em>professional operations.</em></h2></div><a class="text-link light" href="products.html">View all categories →</a></div>
   <div class="equipment-grid">
-    <a class="equipment-card tall" href="products.html#refrigeration"><img src="assets/commercial-refrigerator.jpg" alt="Commercial upright glass-door refrigerator" loading="lazy"><div class="card-overlay"><span>01 / COLD CHAIN</span><h3>Commercial<br>Refrigeration</h3><b>↗</b></div></a>
+    <a class="equipment-card tall" href="products.html#refrigeration"><img src="https://www.nextdaycatering.co.uk/275618-large_default/commercial-refrigerator-upright-cabinet-600-litres-glass-front-single-door-gn2-1-fan-assisted-cooling-da-r600sglass.jpg" alt="Commercial upright display refrigerator"><div class="card-overlay"><span>01 / COLD CHAIN</span><h3>Commercial<br>Refrigeration</h3><b>↗</b></div></a>
     <a class="equipment-card" href="products.html#bakery"><img src="https://images.yybcdn.com/sites/98500/98781/1778214661911232095128047616.jpg" alt="Professional food preparation machinery"><div class="card-overlay"><span>02 / FOOD PREPARATION</span><h3>Processing &<br>Preparation</h3><b>↗</b></div></a>
     <a class="equipment-card" href="products.html#cooking"><img src="https://mrgastro.ch/cdn/shop/collections/kebab-und-snack-doener-und-shawarma-grills-drehspiessgrills.png?v=1773325477&width=1500" alt="Commercial shawarma grill"><div class="card-overlay"><span>03 / COOKING SYSTEMS</span><h3>Cooking &<br>Fast Food</h3><b>↗</b></div></a>
     <a class="equipment-card" href="products.html#stainless"><img src="https://www.fabricainox.com/web/image/598147-8071d142/WhatsApp%20Image%202024-02-14%20at%2009.44.27.jpeg" alt="Stainless steel worktables and shelving"><div class="card-overlay"><span>04 / STAINLESS STEEL</span><h3>Worktables &<br>Storage</h3><b>↗</b></div></a>
