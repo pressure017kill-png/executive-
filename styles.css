@@ -24,3 +24,10 @@
 /* Full-width liquid-glass header: keeps the complete logo sharp while page content moves beneath it. */
 .site-header{background:rgba(16,19,18,.80);backdrop-filter:blur(30px) saturate(1.35);-webkit-backdrop-filter:blur(30px) saturate(1.35);border-bottom:1px solid rgba(255,255,255,.10);box-shadow:0 10px 34px rgba(0,0,0,.16);isolation:isolate}
 .site-header .nav-wrap{position:relative;z-index:1}
+
+/* Consistent sizing for the supplied company logo in the glass header and footer. */
+.brand-image{display:flex;align-items:center;flex:0 0 auto;width:auto;max-width:230px;line-height:0}
+.brand-image img{display:block;width:clamp(150px,17vw,210px);height:auto;max-height:68px;object-fit:contain;object-position:left center}
+.footer-brand{max-width:250px}
+.footer-brand img{width:220px;max-height:92px;object-fit:contain;object-position:left center}
+@media(max-width:700px){.brand-image img{width:clamp(132px,39vw,175px);max-height:58px}.footer-brand img{width:190px;max-height:80px}}
