@@ -2,46 +2,73 @@
 <html lang="en">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f8fa"><meta name="description" content="CHANKKLIN ULTRAMODERN INDUSTRIAL KITCHEN WARES LTD — commercial kitchen, bakery, refrigeration and supermarket equipment in Abuja, Nigeria."><title>Home | CHANKKLIN</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
 <style>
-/* Homepage equipment-card spacing and responsive layout refinement */
+/* Equal equipment portfolio cards */
 .equipment-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: minmax(280px, auto);
   gap: 22px;
   align-items: stretch;
 }
-.equipment-card {
+
+.equipment-card,
+.equipment-card.tall {
+  grid-column: auto;
+  grid-row: auto;
+  width: 100%;
   min-width: 0;
-  min-height: 260px;
+  min-height: 280px;
 }
-@media (min-width: 701px) {
+
+.card-overlay {
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+}
+
+.card-overlay h3 {
+  font-size: clamp(19px, 2vw, 27px);
+  line-height: 1.2;
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+@media (max-width: 1000px) {
   .equipment-grid {
-    grid-template-columns: 1.12fr 1fr 1fr;
-    grid-template-rows: repeat(2, minmax(260px, 1fr));
-    gap: 22px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: minmax(240px, auto);
+    gap: 16px;
   }
 }
-@media (max-width: 700px) {
+
+@media (max-width: 480px) {
   .equipment-grid {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: none;
-    grid-auto-rows: 270px;
-    gap: 18px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: minmax(230px, auto);
+    gap: 12px;
   }
+
   .equipment-card,
   .equipment-card.tall {
-    grid-row: auto;
-    grid-column: auto;
-    min-height: 270px;
+    min-height: 230px;
   }
+
   .card-overlay {
-    left: 20px;
-    right: 20px;
-    bottom: 20px;
+    left: 12px;
+    right: 12px;
+    bottom: 14px;
   }
+
   .card-overlay h3 {
-    font-size: clamp(22px, 6vw, 28px);
+    font-size: clamp(16px, 4.5vw, 20px);
+    line-height: 1.2;
+  }
+
+  .card-overlay span {
+    font-size: 9px;
   }
 }
-
-
 /* CHANKKLIN first-visit opening experience */
 .intro-active{overflow:hidden}
 .intro-splash{position:fixed;inset:0;width:100%;height:100vh;height:100dvh;min-height:100svh;z-index:9999;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#ffffff 0%,#fbfcfd 52%,#f0f3f6 100%);opacity:1;transform:translateY(0);transition:transform 1.05s cubic-bezier(.22,.75,.18,1),opacity .85s ease;touch-action:pan-y;cursor:grab}
