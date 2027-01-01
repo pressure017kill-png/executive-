@@ -1,0 +1,25 @@
+CHANKKLIN PRODUCT ADMIN — SETUP GUIDE
+
+Included:
+- admin.html and admin.js: private product dashboard
+- supabase-config.js: Supabase URL and publishable browser key
+- supabase-setup-extra.sql: imports the existing 81 products and adds the storage SELECT policy
+- gallery.html: loads published products from Supabase, with JSON fallback
+
+NEXT SUPABASE STEP:
+1. Open Supabase → SQL Editor → New query.
+2. Paste all of supabase-setup-extra.sql and run it once.
+3. If it reports that the storage SELECT policy already exists, remove only that CREATE POLICY block and run the INSERT block separately.
+
+DEPLOY:
+1. Upload the contents of this package to the ROOT of the existing GitHub repository, replacing matching files.
+2. Commit and push; Vercel should redeploy automatically.
+3. Open your website domain followed by /admin.html.
+4. Sign in using the client's Supabase email and password.
+5. Test adding a sample product and confirm it appears in gallery.html. Then test editing and deleting a disposable test product.
+
+SECURITY:
+- supabase-config.js contains only the publishable key, which is designed for browser use.
+- Never put a secret/service_role key in website files.
+- RLS policies are the security boundary. The admin account must remain in chankklin_admins.
+- Keep account recovery details and domain ownership documented for handover.

@@ -226,48 +226,48 @@
 <div class="eq-modal-backdrop" id="eqModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="eqModalTitle"><div class="eq-modal"><button class="eq-modal-close" id="eqModalClose" aria-label="Close product preview">×</button><div class="eq-modal-image"><img id="eqModalImage" src="" alt=""></div><div class="eq-modal-copy"><small id="eqModalCategory"></small><h2 id="eqModalTitle"></h2><p>Interested in this equipment? Contact CHANKKLIN to ask about availability, specifications and pricing for your requirements.</p><button class="eq-modal-add" id="eqModalAdd" type="button">＋ Add to enquiry</button></div></div></div>
 <div class="eq-drawer-backdrop" id="eqDrawerBackdrop"><aside class="eq-drawer" role="dialog" aria-modal="true" aria-labelledby="eqDrawerTitle"><div class="eq-drawer-head"><h2 id="eqDrawerTitle">Your enquiry</h2><button class="eq-drawer-close" id="eqDrawerClose" aria-label="Close enquiry list">×</button></div><div class="eq-selected" id="eqSelected"></div><button class="eq-wa-button" id="eqWhatsApp" type="button" disabled>Continue on WhatsApp ↗</button></aside></div>
 <div class="eq-toast" id="eqToast" role="status" aria-live="polite"></div>
-<script>
+<script type="module">
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+import { SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY } from './supabase-config.js';
+const supabase = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
 let products = [];
 const perPage=12;let currentPage=1;let selected=new Map();let activeProduct=null;
 const grid=document.getElementById('equipmentGrid'),pagination=document.getElementById('eqPagination');
 const iconEye='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.7"/></svg>';
 const iconPlus='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
-function render(){const start=(currentPage-1)*perPage;const page=products.slice(start,start+perPage);grid.innerHTML=page.map(p=>`<article class="equipment-item" data-id="${p.id}"><div class="eq-photo" role="group" aria-label="${p.name}"><img src="${p.image}" alt="${p.name}" loading="lazy"><span class="eq-glass-actions"><button class="eq-glass" type="button" data-action="view" aria-label="View ${p.name}">${iconEye}</button><button class="eq-glass" type="button" data-action="add" aria-label="Add ${p.name} to enquiry">${iconPlus}</button></span></div><div class="eq-caption"><small>${p.category}</small><h2>${p.name}</h2></div></article>`).join('');
+function render(){const start=(currentPage-1)*perPage;const page=products.slice(start,start+perPage);grid.innerHTML=page.map(p=>`<article class="equipment-item" data-id="${p.id}"><div class="eq-photo" role="group" aria-label="${p.name}"><img src="${p.image_url || p.image}" alt="${p.name}" loading="lazy"><span class="eq-glass-actions"><button class="eq-glass" type="button" data-action="view" aria-label="View ${p.name}">${iconEye}</button><button class="eq-glass" type="button" data-action="add" aria-label="Add ${p.name} to enquiry">${iconPlus}</button></span></div><div class="eq-caption"><small>${p.category}</small><h2>${p.name}</h2></div></article>`).join('');
  document.getElementById('galleryCount').innerHTML=`SHOWING <strong>${start+1}–${Math.min(start+perPage,products.length)}</strong> OF <strong>${products.length} EQUIPMENT PHOTOS</strong>`;
  const total=Math.ceil(products.length/perPage);pagination.innerHTML=`<button class="eq-page-btn" data-page="${currentPage-1}" ${currentPage===1?'disabled':''}>Previous</button>`+Array.from({length:total},(_,i)=>`<button class="eq-page-btn" data-page="${i+1}" ${currentPage===i+1?'aria-current="page"':''}>${i+1}</button>`).join('')+`<button class="eq-page-btn" data-page="${currentPage+1}" ${currentPage===total?'disabled':''}>Next</button>`;
 }
 function toast(msg){const t=document.getElementById('eqToast');t.textContent=msg;t.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('show'),1900)}
 function add(p){selected.set(p.id,p);updateEnquiry();toast('Added to your enquiry')}
-function updateEnquiry(){document.getElementById('eqFabCount').textContent=selected.size;const box=document.getElementById('eqSelected');if(!selected.size){box.innerHTML='<p class="eq-empty">Your enquiry list is empty. Browse the equipment gallery and use the plus icon to add products you would like to ask about.</p>'}else{box.innerHTML=[...selected.values()].map(p=>`<div class="eq-selected-item"><img src="${p.image}" alt=""><div><strong>${p.name}</strong><small>${p.category}</small></div><button class="eq-remove" data-remove="${p.id}">Remove</button></div>`).join('')}document.getElementById('eqWhatsApp').disabled=!selected.size}
+function updateEnquiry(){document.getElementById('eqFabCount').textContent=selected.size;const box=document.getElementById('eqSelected');if(!selected.size){box.innerHTML='<p class="eq-empty">Your enquiry list is empty. Browse the equipment gallery and use the plus icon to add products you would like to ask about.</p>'}else{box.innerHTML=[...selected.values()].map(p=>`<div class="eq-selected-item"><img src="${p.image_url || p.image}" alt=""><div><strong>${p.name}</strong><small>${p.category}</small></div><button class="eq-remove" data-remove="${p.id}">Remove</button></div>`).join('')}document.getElementById('eqWhatsApp').disabled=!selected.size}
 function openModal(p){activeProduct=p;document.getElementById('eqModalImage').src=p.image;document.getElementById('eqModalImage').alt=p.name;document.getElementById('eqModalCategory').textContent=p.category;document.getElementById('eqModalTitle').textContent=p.name;document.getElementById('eqModalBackdrop').classList.add('open');document.body.style.overflow='hidden'}
 function closeModal(){document.getElementById('eqModalBackdrop').classList.remove('open');document.body.style.overflow=''}
 function openDrawer(){updateEnquiry();document.getElementById('eqDrawerBackdrop').classList.add('open');document.body.style.overflow='hidden'}function closeDrawer(){document.getElementById('eqDrawerBackdrop').classList.remove('open');document.body.style.overflow=''}
-grid.addEventListener('click',e=>{const card=e.target.closest('.equipment-item');if(!card)return;const p=products.find(x=>x.id===Number(card.dataset.id));const action=e.target.closest('[data-action]');if(action){if(action.dataset.action==='view')openModal(p);else add(p);return}const photo=e.target.closest('.eq-photo');if(photo){const active=card.classList.toggle('is-active');}});
+grid.addEventListener('click',e=>{const card=e.target.closest('.equipment-item');if(!card)return;const p=products.find(x=>String(x.id)===card.dataset.id);const action=e.target.closest('[data-action]');if(action){if(action.dataset.action==='view')openModal(p);else add(p);return}const photo=e.target.closest('.eq-photo');if(photo){const active=card.classList.toggle('is-active');}});
 grid.addEventListener('keydown',e=>{const action=e.target.closest('[data-action]');if(action&&(e.key==='Enter'||e.key===' ')){e.preventDefault();action.click()}});
 pagination.addEventListener('click',e=>{const b=e.target.closest('[data-page]');if(!b||b.disabled)return;currentPage=Number(b.dataset.page);render();window.scrollTo({top:document.querySelector('.equipment-page').offsetTop-30,behavior:'smooth'})});
-document.getElementById('eqModalClose').addEventListener('click',closeModal);document.getElementById('eqModalBackdrop').addEventListener('click',e=>{if(e.target.id==='eqModalBackdrop')closeModal()});document.getElementById('eqModalAdd').addEventListener('click',()=>{if(activeProduct)add(activeProduct);closeModal()});document.getElementById('eqEnquiryFab').addEventListener('click',openDrawer);document.getElementById('eqDrawerClose').addEventListener('click',closeDrawer);document.getElementById('eqDrawerBackdrop').addEventListener('click',e=>{if(e.target.id==='eqDrawerBackdrop')closeDrawer()});document.getElementById('eqSelected').addEventListener('click',e=>{const b=e.target.closest('[data-remove]');if(!b)return;selected.delete(Number(b.dataset.remove));updateEnquiry()});document.getElementById('eqWhatsApp').addEventListener('click',()=>{if(!selected.size)return;const lines=[...selected.values()].map((p,i)=>`${i+1}. ${p.name} (${p.category})`);const msg='Hello CHANKKLIN, I would like to enquire about the following equipment:\n'+lines.join('\n')+'\nPlease share availability, specifications and pricing. Thank you.';window.open('https://wa.me/2348147358028?text='+encodeURIComponent(msg),'_blank','noopener')});document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeDrawer()}});
+document.getElementById('eqModalClose').addEventListener('click',closeModal);document.getElementById('eqModalBackdrop').addEventListener('click',e=>{if(e.target.id==='eqModalBackdrop')closeModal()});document.getElementById('eqModalAdd').addEventListener('click',()=>{if(activeProduct)add(activeProduct);closeModal()});document.getElementById('eqEnquiryFab').addEventListener('click',openDrawer);document.getElementById('eqDrawerClose').addEventListener('click',closeDrawer);document.getElementById('eqDrawerBackdrop').addEventListener('click',e=>{if(e.target.id==='eqDrawerBackdrop')closeDrawer()});document.getElementById('eqSelected').addEventListener('click',e=>{const b=e.target.closest('[data-remove]');if(!b)return;selected.delete(b.dataset.remove);updateEnquiry()});document.getElementById('eqWhatsApp').addEventListener('click',()=>{if(!selected.size)return;const lines=[...selected.values()].map((p,i)=>`${i+1}. ${p.name} (${p.category})`);const msg='Hello CHANKKLIN, I would like to enquire about the following equipment:\n'+lines.join('\n')+'\nPlease share availability, specifications and pricing. Thank you.';window.open('https://wa.me/2348147358028?text='+encodeURIComponent(msg),'_blank','noopener')});document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeDrawer()}});
 async function loadProducts() {
   try {
-    const response = await fetch('./gallery-products.json', {
-      cache: 'no-store'
-    });
-
-    if (!response.ok) throw new Error('Could not load product data');
-
-    const data = await response.json();
-
-    if (!Array.isArray(data) || data.length !== 81) {
-      throw new Error('Product data is incomplete or invalid');
-    }
-
-    products = data;
-    render();
-    updateEnquiry();
-
+    const { data, error } = await supabase.from('products')
+      .select('id,name,category,description,image_url,is_published,sort_order,created_at')
+      .eq('is_published', true).order('sort_order', {ascending:true}).order('created_at', {ascending:false});
+    if (error) throw error;
+    products = (data || []).map(p => ({...p, image:p.image_url}));
+    render(); updateEnquiry();
   } catch (error) {
-    console.error('Gallery product loading error:', error);
-    grid.innerHTML = '<p style="color:#f3f1e9;padding:20px">The equipment gallery could not load. Please refresh the page.</p>';
-    document.getElementById('galleryCount').textContent = 'PRODUCTS COULD NOT BE LOADED';
+    console.error('Supabase gallery loading error:', error);
+    try {
+      const response = await fetch('./gallery-products.json', {cache:'no-store'});
+      const fallback = await response.json();
+      if (!Array.isArray(fallback)) throw new Error('Invalid fallback');
+      products = fallback; render(); updateEnquiry();
+    } catch (fallbackError) {
+      grid.innerHTML = '<p style="color:#17263b;padding:20px">The equipment gallery could not load. Please refresh the page.</p>';
+      document.getElementById('galleryCount').textContent = 'PRODUCTS COULD NOT BE LOADED';
+    }
   }
 }
 loadProducts();
