@@ -31,3 +31,269 @@
 .footer-brand{max-width:250px}
 .footer-brand img{width:220px;max-height:92px;object-fit:contain;object-position:left center}
 @media(max-width:700px){.brand-image img{width:clamp(132px,39vw,175px);max-height:58px}.footer-brand img{width:190px;max-height:80px}}
+
+/* =========================================
+   CHANKKLIN — PREMIUM CORPORATE BLUE THEME
+   ========================================= */
+
+:root {
+  --ink: #17263B;
+  --panel: #FFFFFF;
+  --cream: #F7F9FC;
+  --muted: #68778A;
+  --gold: #D92738;
+  --line: rgba(18, 54, 107, .13);
+}
+
+/* Main backgrounds */
+body {
+  background: #F7F9FC;
+  color: #17263B;
+}
+
+/* Top information bar */
+.topline {
+  background: #10294F;
+  color: #D5DFED;
+}
+.topline a {
+  color: #FFFFFF;
+}
+
+/* Navigation */
+.site-header {
+  background: rgba(18, 54, 107, .96);
+  border-bottom: 1px solid rgba(255,255,255,.12);
+}
+.brand {
+  color: #FFFFFF;
+}
+.brand-mark {
+  border-color: #D92738;
+  color: #FFFFFF;
+}
+.brand-mark span {
+  color: #D92738;
+}
+.brand-name small {
+  color: #D5DFED;
+}
+.main-nav {
+  color: #E5ECF5;
+}
+.main-nav a:hover,
+.main-nav a.active {
+  color: #FF6571;
+}
+.nav-cta {
+  border-color: #FFFFFF;
+}
+.nav-cta span {
+  color: #FF6571;
+}
+.menu-toggle {
+  color: #FFFFFF;
+}
+
+/* Homepage hero */
+.hero {
+  background: #12366B;
+  color: #FFFFFF;
+}
+.hero-shade {
+  background:
+    linear-gradient(90deg, rgba(10,32,65,.96) 0%, rgba(10,32,65,.78) 42%, rgba(10,32,65,.20) 100%),
+    linear-gradient(0deg, rgba(10,32,65,.45), transparent 50%);
+}
+.eyebrow,
+.hero h1 em,
+.page-hero h1 em,
+h2 em {
+  color: #E04452;
+}
+.hero-copy {
+  color: #E0E8F3;
+}
+.btn-gold {
+  background: #D92738;
+  color: #FFFFFF;
+}
+.btn-dark {
+  background: #12366B;
+  color: #FFFFFF;
+}
+.text-link {
+  border-color: #D92738;
+}
+.text-link span {
+  color: #D92738;
+}
+.hero-note {
+  color: #E0E8F3;
+}
+.pulse {
+  background: #E04452;
+  box-shadow: 0 0 0 5px rgba(217,39,56,.18);
+}
+.hero-index span {
+  color: #FF6571;
+}
+
+/* Main content */
+.section-kicker,
+.section-kicker.gold {
+  color: #D92738;
+}
+.intro-grid > div,
+.prose {
+  color: #68778A;
+}
+.lead {
+  color: #253B59;
+}
+.intro-grid .text-link {
+  color: #12366B;
+}
+
+/* Dark feature sections */
+.dark-band {
+  background: #12366B;
+  color: #FFFFFF;
+}
+.card-overlay span,
+.product-info span,
+.industry span {
+  color: #FF8790;
+}
+.equipment-card {
+  background: #E9EEF5;
+}
+.card-overlay b {
+  color: #FF6571;
+}
+
+/* Feature section */
+.feature-copy p {
+  color: #68778A;
+}
+
+/* Call-to-action */
+.cta-band {
+  background: #EAF0F8;
+  color: #12366B;
+}
+.cta-band .section-kicker {
+  color: #D92738;
+}
+
+/* Inner page hero */
+.page-hero {
+  background: linear-gradient(110deg, #10294F 0%, #194A85 100%);
+  color: #FFFFFF;
+}
+.page-hero p {
+  color: #E0E8F3;
+}
+
+/* Values and services */
+.values-grid span,
+.service-card > span {
+  color: #D92738;
+}
+.values-grid p {
+  color: #68778A;
+}
+.service-grid {
+  background: #DCE4EF;
+  border-color: #DCE4EF;
+}
+.service-card {
+  background: #FFFFFF;
+}
+.service-symbol {
+  color: #D92738;
+}
+.service-card p {
+  color: #68778A;
+}
+
+/* Products */
+.product-photo {
+  background: #E9EEF5;
+}
+.product-photo img {
+  background: #FFFFFF;
+}
+.product-info span {
+  color: #D92738;
+}
+.product-info p {
+  color: #68778A;
+}
+.fine-print {
+  color: #68778A;
+  border-color: #DCE4EF;
+}
+
+/* Industries and gallery */
+.industry {
+  background: #FFFFFF;
+}
+.industry p {
+  color: #68778A;
+}
+.gallery-grid figure {
+  background: #E9EEF5;
+}
+
+/* Contact section */
+.contact-detail {
+  border-color: #DCE4EF;
+}
+.contact-detail span {
+  color: #68778A;
+}
+.contact-detail p {
+  color: #68778A;
+}
+.enquiry-form {
+  background: #EAF0F8;
+}
+.enquiry-form input,
+.enquiry-form select,
+.enquiry-form textarea {
+  background: #FFFFFF;
+  border-color: #CCD7E5;
+}
+.enquiry-form input:focus,
+.enquiry-form textarea:focus,
+.enquiry-form select:focus {
+  border-color: #D92738;
+}
+.enquiry-form small {
+  color: #68778A;
+}
+
+/* Footer */
+.footer {
+  background: #10294F;
+  color: #FFFFFF;
+}
+.footer-main p {
+  color: #C1CDDC;
+}
+.footer-links {
+  color: #E0E8F3;
+}
+.footer-bottom {
+  border-color: rgba(255,255,255,.15);
+  color: #B0BED0;
+}
+
+/* Mobile navigation */
+@media(max-width:700px) {
+  .main-nav {
+    background: #12366B;
+    border-top-color: rgba(255,255,255,.15);
+  }
+}
