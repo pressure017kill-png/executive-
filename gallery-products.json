@@ -1,518 +1,488 @@
 [
   {
     "id": 1,
-    "name": "Retail gondola shelving",
+    "name": "Double-Sided Supermarket Gondola Shelf - 5 Tier",
     "category": "Retail & supermarket",
     "image": "assets/products/chankklin-equipment-01.webp"
   },
   {
     "id": 2,
-    "name": "Chest display freezer",
+    "name": "Supermarket Checkout Counter",
     "category": "Refrigeration",
     "image": "assets/products/chankklin-equipment-02.webp"
   },
   {
     "id": 3,
-    "name": "Commercial gas cooking range",
+    "name": "6-Burner Commercial Gas Cooking Range with Undershelf",
     "category": "Cooking equipment",
     "image": "assets/products/chankklin-equipment-03.webp"
   },
   {
     "id": 4,
-    "name": "Digital weighing scale",
+    "name": "Digital Platform Weighing Scale",
     "category": "Retail & food service",
     "image": "assets/products/chankklin-equipment-04.webp"
   },
   {
     "id": 5,
-    "name": "Hot food display cabinet",
+    "name": "Double Kettle Commercial Popcorn Machine",
     "category": "Food display",
     "image": "assets/products/chankklin-equipment-05.webp"
   },
   {
     "id": 6,
-    "name": "Countertop popcorn machine",
+    "name": "Commercial Cotton Candy / Candy Floss Machine",
     "category": "Food preparation",
     "image": "assets/products/chankklin-equipment-06.webp"
   },
   {
     "id": 7,
-    "name": "Double-plate crepe / griddle unit",
+    "name": "Double Head Waffle Cone Maker",
     "category": "Cooking equipment",
     "image": "assets/products/chankklin-equipment-07.webp"
   },
   {
     "id": 8,
-    "name": "Refrigerated service counter",
+    "name": "Island Chest Display Freezer - Sliding Glass Door",
     "category": "Refrigeration",
     "image": "assets/products/chankklin-equipment-08.webp"
   },
   {
     "id": 9,
-    "name": "Stainless extraction / sink station",
+    "name": "Stainless Steel Kitchen Extractor Hood with Exhaust Fan",
     "category": "Stainless workspaces",
     "image": "assets/products/chankklin-equipment-09.webp"
   },
   {
     "id": 10,
-    "name": "Upright glass-door refrigerator",
+    "name": "3-Door Upright Glass Display Chiller",
     "category": "Refrigeration",
     "image": "assets/products/chankklin-equipment-10.webp"
   },
   {
     "id": 11,
-    "name": "Commercial air-cooled refrigeration unit",
+    "name": "Cold Room Condensing Unit / Refrigeration Unit",
     "category": "Refrigeration",
     "image": "assets/products/chankklin-equipment-11.webp"
   },
   {
     "id": 12,
-    "name": "Spiral dough mixer",
+    "name": "Spiral Dough Mixer",
     "category": "Bakery equipment",
     "image": "assets/products/chankklin-equipment-12.webp"
   },
   {
     "id": 13,
-    "name": "Heated display cabinet",
+    "name": "Curved Glass Cake Display Chiller",
     "category": "Food display",
     "image": "assets/products/chankklin-equipment-13.webp"
   },
   {
     "id": 14,
-    "name": "Digital weighing scale",
+    "name": "Digital Price Computing Scale",
     "category": "Retail & food service",
     "image": "assets/products/chankklin-equipment-14.webp"
   },
   {
     "id": 15,
-    "name": "Commercial bakery oven",
+    "name": "3-Deck 6-Tray Commercial Bakery Deck Oven",
     "category": "Bakery equipment",
     "image": "assets/products/chankklin-equipment-15.webp"
   },
   {
     "id": 16,
-    "name": "Retail display shelving",
+    "name": "Wire Retail Display Rack / Basket Shelf",
     "category": "Retail & supermarket",
     "image": "assets/products/chankklin-equipment-16.webp"
   },
   {
     "id": 17,
-    "name": "Retail gondola shelving",
+    "name": "Single-Sided Supermarket Gondola Shelf - Wall Shelf",
     "category": "Retail & supermarket",
     "image": "assets/products/chankklin-equipment-17.webp"
   },
   {
     "id": 18,
-    "name": "Upright commercial refrigerator",
+    "name": "4-Door Stainless Steel Upright Chiller / Freezer",
     "category": "Refrigeration",
     "image": "assets/products/chankklin-equipment-18.webp"
   },
   {
     "id": 19,
-    "name": "Commercial oven cabinet",
+    "name": "3-Deck Commercial Bakery Oven",
     "category": "Bakery equipment",
     "image": "assets/products/chankklin-equipment-19.webp"
   },
   {
     "id": 20,
-    "name": "Refrigerated display counter",
+    "name": "Open Multideck Display Chiller",
     "category": "Refrigeration",
     "image": "assets/products/chankklin-equipment-20.webp"
   },
   {
     "id": 21,
-    "name": "Beverage display refrigerator",
+    "name": "Single Door Beverage Display Chiller",
     "category": "Refrigeration",
     "image": "assets/products/chankklin-equipment-21.webp"
   },
   {
     "id": 22,
-    "name": "Glass-door display refrigerator",
+    "name": "4-Door Glass Door Display Chiller",
     "category": "Refrigeration",
     "image": "assets/products/chankklin-equipment-22.webp"
   },
   {
     "id": 23,
-    "name": "Walk-in cold-room door",
+    "name": "Walk-In Cold Room",
     "category": "Refrigeration",
     "image": "assets/products/chankklin-equipment-23.webp"
   },
   {
     "id": 24,
-    "name": "Glass-door display freezer",
+    "name": "3-Door Back Bar Cooler",
     "category": "Refrigeration",
     "image": "assets/products/chankklin-equipment-24.webp"
   },
   {
     "id": 25,
-    "name": "Commercial refrigeration display",
+    "name": "Walk-In Cold Room Interior with Evaporator and Shelving",
     "category": "Refrigeration",
     "image": "assets/products/chankklin-equipment-25.webp"
   },
   {
     "id": 26,
-    "name": "Supermarket checkout / display unit",
+    "name": "Popsicle / Ice Lolly Making Machine",
     "category": "Retail & supermarket",
     "image": "assets/products/chankklin-equipment-26.webp"
   },
   {
     "id": 27,
-    "name": "Chest display freezer",
+    "name": "Island Chest Display Freezer",
     "category": "Refrigeration",
     "image": "assets/products/chankklin-equipment-27.webp"
   },
   {
     "id": 28,
-    "name": "Commercial blender",
+    "name": "Commercial Heavy-Duty Blender",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-28.webp"
   },
   {
     "id": 29,
-    "name": "Commercial dough mixer",
+    "name": "Commercial Bread Slicer Machine",
     "category": "Bakery equipment",
     "image": "assets/products/chankklin-equipment-29.webp"
   },
   {
     "id": 30,
-    "name": "Countertop food mixer",
+    "name": "Electric Citrus Juicer",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-30.webp"
   },
   {
     "id": 31,
-    "name": "Beverage dispenser",
+    "name": "Double Tank Cold Juice Dispenser",
     "category": "Food service",
     "image": "assets/products/chankklin-equipment-31.webp"
   },
   {
     "id": 32,
-    "name": "Commercial blender station",
+    "name": "Silver Crest 4 Litre 2-in-1 Commercial Blender",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-32.webp"
   },
   {
     "id": 33,
-    "name": "Stainless food-processing machine",
+    "name": "Commercial Juice Extractor",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-33.webp"
   },
   {
     "id": 34,
-    "name": "Commercial juice extractor",
+    "name": "Stainless Steel Juice Dispenser Stand",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-34.webp"
   },
   {
     "id": 35,
-    "name": "Juice dispenser",
+    "name": "Automatic Orange Juicer Machine",
     "category": "Food service",
     "image": "assets/products/chankklin-equipment-35.webp"
   },
   {
     "id": 36,
-    "name": "Stainless food-processing machine",
+    "name": "Commercial Dry Grinder / Spice Grinder",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-36.webp"
   },
   {
     "id": 37,
-    "name": "Display cabinet",
+    "name": "Rotating Cake Display Cabinet - Gold",
     "category": "Food display",
     "image": "assets/products/chankklin-equipment-37.webp"
   },
   {
     "id": 38,
-    "name": "Shopping trolley",
+    "name": "Supermarket Shopping Trolley",
     "category": "Retail & supermarket",
     "image": "assets/products/chankklin-equipment-38.webp"
   },
   {
     "id": 39,
-    "name": "Commercial food-processing machine",
+    "name": "Commercial Ice Cube Making Machine",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-39.webp"
   },
   {
     "id": 40,
-    "name": "Commercial washing machine",
+    "name": "Industrial Washing Machine / Washer Extractor",
     "category": "Cleaning equipment",
     "image": "assets/products/chankklin-equipment-40.webp"
   },
   {
     "id": 41,
-    "name": "Conveyor food-processing machine",
+    "name": "Automatic Band Sealing Machine",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-41.webp"
   },
   {
     "id": 42,
-    "name": "Commercial food-processing machine",
+    "name": "Commercial Oil Press / Peanut Butter Machine",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-42.webp"
   },
   {
     "id": 43,
-    "name": "Stainless food-processing machine",
+    "name": "Commercial Potato Peeler Machine",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-43.webp"
   },
   {
     "id": 44,
-    "name": "Upright commercial refrigerator",
+    "name": "3-Door Stainless Steel Upright Chiller",
     "category": "Refrigeration",
     "image": "assets/products/chankklin-equipment-44.webp"
   },
   {
     "id": 45,
-    "name": "Stainless storage rack",
+    "name": "Food Dehydrator / Drying Machine",
     "category": "Stainless workspaces",
     "image": "assets/products/chankklin-equipment-45.webp"
   },
   {
     "id": 46,
-    "name": "Commercial cooking equipment",
+    "name": "4-Burner Gas BBQ Grill with Cabinet",
     "category": "Cooking equipment",
     "image": "assets/products/chankklin-equipment-46.webp"
   },
   {
     "id": 47,
-    "name": "Rotisserie oven",
+    "name": "Vertical Rotisserie Chicken Oven",
     "category": "Cooking equipment",
     "image": "assets/products/chankklin-equipment-47.webp"
   },
   {
     "id": 48,
-    "name": "Commercial rotisserie oven",
+    "name": "Commercial Shawarma / Vertical Grill Machine",
     "category": "Cooking equipment",
     "image": "assets/products/chankklin-equipment-48.webp"
   },
   {
     "id": 49,
-    "name": "Countertop commercial oven",
+    "name": "Countertop Convection Oven",
     "category": "Bakery equipment",
     "image": "assets/products/chankklin-equipment-49.webp"
   },
   {
     "id": 50,
-    "name": "Stainless food-processing machine",
+    "name": "Double Tank Gas Deep Fryer",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-50.webp"
   },
   {
     "id": 51,
-    "name": "Commercial cooking appliance",
+    "name": "Gas Griddle with Oven Base",
     "category": "Cooking equipment",
     "image": "assets/products/chankklin-equipment-51.webp"
   },
   {
     "id": 52,
-    "name": "Stainless service counter",
+    "name": "Stainless Steel Work Table with Sliding Door Cabinet",
     "category": "Stainless workspaces",
     "image": "assets/products/chankklin-equipment-52.webp"
   },
   {
     "id": 53,
-    "name": "Stainless work counter",
+    "name": "Stainless Steel Work Table with Cabinet",
     "category": "Stainless workspaces",
     "image": "assets/products/chankklin-equipment-53.webp"
   },
   {
     "id": 54,
-    "name": "Commercial gas cooking range",
+    "name": "4-Burner Commercial Gas Cooking Range",
     "category": "Cooking equipment",
     "image": "assets/products/chankklin-equipment-54.webp"
   },
   {
     "id": 55,
-    "name": "Commercial gas cooking range",
+    "name": "4-Burner Commercial Gas Cooking Range with Stand",
     "category": "Cooking equipment",
     "image": "assets/products/chankklin-equipment-55.webp"
   },
   {
     "id": 56,
-    "name": "Commercial gas cooking range",
+    "name": "6-Burner Commercial Gas Cooking Range with Double Oven",
     "category": "Cooking equipment",
     "image": "assets/products/chankklin-equipment-56.webp"
   },
   {
     "id": 57,
-    "name": "Commercial gas cooking range",
+    "name": "6-Burner Countertop Gas Cooking Range",
     "category": "Cooking equipment",
     "image": "assets/products/chankklin-equipment-57.webp"
   },
   {
     "id": 58,
-    "name": "Stainless worktable",
+    "name": "Stainless Steel Single Bowl Sink with Drainboard",
     "category": "Stainless workspaces",
     "image": "assets/products/chankklin-equipment-58.webp"
   },
   {
     "id": 59,
-    "name": "Refrigerated display case",
+    "name": "Bain Marie Food Warmer Display Counter",
     "category": "Refrigeration",
     "image": "assets/products/chankklin-equipment-59.webp"
   },
   {
     "id": 60,
-    "name": "Mobile service trolley",
+    "name": "3-Tier Service Trolley - Blue",
     "category": "Food service",
     "image": "assets/products/chankklin-equipment-60.webp"
   },
   {
     "id": 61,
-    "name": "Commercial sandwich press",
+    "name": "Commercial Panini / Sandwich Press Grill",
     "category": "Cooking equipment",
     "image": "assets/products/chankklin-equipment-61.webp"
   },
   {
     "id": 62,
-    "name": "Commercial food-processing machine",
+    "name": "Commercial Shawarma Machine",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-62.webp"
   },
   {
     "id": 63,
-    "name": "Commercial food warmer",
+    "name": "Double Tank Electric Deep Fryer",
     "category": "Food display",
     "image": "assets/products/chankklin-equipment-63.webp"
   },
   {
     "id": 64,
-    "name": "Commercial mixer set",
+    "name": "Planetary Cake Mixers",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-64.webp"
   },
   {
     "id": 65,
-    "name": "Commercial countertop appliance",
+    "name": "Single Waffle Maker",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-65.webp"
   },
   {
     "id": 66,
-    "name": "Commercial warming cabinet",
+    "name": "Heated Food Display Warmer",
     "category": "Food display",
     "image": "assets/products/chankklin-equipment-66.webp"
   },
   {
     "id": 67,
-    "name": "Stainless food-processing machine",
+    "name": "Automatic Donut Making / Frying Machine",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-67.webp"
   },
   {
     "id": 68,
-    "name": "Commercial oven / warming cabinet",
+    "name": "Commercial Food Dehydrator",
     "category": "Cooking equipment",
     "image": "assets/products/chankklin-equipment-68.webp"
   },
   {
     "id": 69,
-    "name": "Commercial oven",
+    "name": "2-Deck 4-Tray Bakery Deck Oven",
     "category": "Cooking equipment",
     "image": "assets/products/chankklin-equipment-69.webp"
   },
   {
     "id": 70,
-    "name": "Stainless storage cabinet",
+    "name": "Rotary Rack Oven",
     "category": "Stainless workspaces",
     "image": "assets/products/chankklin-equipment-70.webp"
   },
   {
     "id": 71,
-    "name": "Commercial oven cabinet",
+    "name": "3-Deck Bakery Deck Oven",
     "category": "Bakery equipment",
     "image": "assets/products/chankklin-equipment-71.webp"
   },
   {
     "id": 72,
-    "name": "Equipment handling trolley",
+    "name": "Aluminium Hand Truck / Sack Trolley",
     "category": "Food service",
     "image": "assets/products/chankklin-equipment-72.webp"
   },
   {
     "id": 73,
-    "name": "Stainless food-processing machine",
+    "name": "Gas Chin-Chin / Donut Extruder Fryer Machine",
     "category": "Food processing",
     "image": "assets/products/chankklin-equipment-73.webp"
   },
   {
     "id": 74,
-    "name": "Commercial dough sheeter",
+    "name": "Commercial Dough Sheeter / Dough Moulder",
     "category": "Bakery equipment",
     "image": "assets/products/chankklin-equipment-74.webp"
   },
   {
     "id": 75,
-    "name": "Spiral dough mixer",
+    "name": "Spiral Dough Mixer",
     "category": "Bakery equipment",
     "image": "assets/products/chankklin-equipment-75.webp"
   },
   {
     "id": 76,
-    "name": "Retail produce display",
+    "name": "Fruit and Vegetable Display Rack - Green",
     "category": "Retail & supermarket",
     "image": "assets/products/chankklin-equipment-76.webp"
   },
   {
     "id": 77,
-    "name": "Retail shelving",
+    "name": "Supermarket Gondola Shelves",
     "category": "Retail & supermarket",
     "image": "assets/products/chankklin-equipment-77.webp"
   },
   {
     "id": 78,
-    "name": "Platform trolley",
+    "name": "Platform Trolley / Flatbed Hand Truck",
     "category": "Food service",
     "image": "assets/products/chankklin-equipment-78.webp"
   },
   {
     "id": 79,
-    "name": "Retail display accessories",
+    "name": "Supermarket Shopping Baskets",
     "category": "Retail & supermarket",
     "image": "assets/products/chankklin-equipment-79.webp"
   },
   {
     "id": 80,
-    "name": "Mobile display stand",
+    "name": "Round Wire Display Rack - 4 Tier",
     "category": "Retail & supermarket",
     "image": "assets/products/chankklin-equipment-80.webp"
   },
   {
     "id": 81,
-    "name": "Commercial spiral mixers",
+    "name": "Spiral Dough Mixers - 8kg, 12.5kg and 25kg",
     "category": "Bakery equipment",
     "image": "assets/products/chankklin-equipment-81.webp"
-  },
-  {
-    "id": 82,
-    "name": "Commercial food-processing machine",
-    "category": "Food processing",
-    "image": "assets/products/chankklin-equipment-82.webp"
-  },
-  {
-    "id": 83,
-    "name": "Commercial oven cabinet",
-    "category": "Bakery equipment",
-    "image": "assets/products/chankklin-equipment-83.webp"
-  },
-  {
-    "id": 84,
-    "name": "Stainless worktable",
-    "category": "Stainless workspaces",
-    "image": "assets/products/chankklin-equipment-84.webp"
-  },
-  {
-    "id": 85,
-    "name": "Commercial oven",
-    "category": "Bakery equipment",
-    "image": "assets/products/chankklin-equipment-85.webp"
-  },
-  {
-    "id": 86,
-    "name": "Equipment hand truck",
-    "category": "Food service",
-    "image": "assets/products/chankklin-equipment-86.webp"
   }
 ]
