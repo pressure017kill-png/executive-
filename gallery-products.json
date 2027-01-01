@@ -283,7 +283,7 @@
   },
   {
     "id": 48,
-    "name": "Commercial Shawarma / Vertical Grill Machine",
+    "name": "Food Dryer / Dehydrator",
     "category": "Cooking equipment",
     "image": "assets/products/chankklin-equipment-48.webp"
   },
@@ -355,7 +355,7 @@
   },
   {
     "id": 60,
-    "name": "3-Tier Service Trolley - Blue",
+    ""name": "3-Tier Service Trolley - Stainless",
     "category": "Food service",
     "image": "assets/products/chankklin-equipment-60.webp"
   },
